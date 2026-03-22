@@ -1,4 +1,4 @@
-![alt](url)#Activity 2-1_요약 능력#
+#Activity 2-1_요약 능력#
 
 Chat GPT:AI는 1950년대 앨런 튜링의 연구와 다트머스 회의에서 시작됐다. 이후 침체기를 거쳐 2000년대 빅데이터와 딥러닝 발전으로 급성장해 오늘날 다양한 분야에 활용되고 있다.-인공지능의 시작과 현재는 알 수 있으나 인공지능이 어떻게 발전했는지 알 수 없음. 세 인공지능 중 가장 정보량이 적음.
 
@@ -144,7 +144,6 @@ Gemini
 #Activity 2-4_멀티모달(이미지 분석)#
 
 <img width="1274" height="1274" alt="우는 고양이 사진" src="https://github.com/user-attachments/assets/0ec450a2-f0a5-4941-99e0-7590d74a32f6" />
-
  
 Chat GPT
 
