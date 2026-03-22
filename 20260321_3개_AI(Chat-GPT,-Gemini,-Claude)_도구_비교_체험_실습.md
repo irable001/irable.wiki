@@ -143,7 +143,7 @@ Gemini
 
 #Activity 2-4_멀티모달(이미지 분석)#
 
-<img width="1274" height="1274" alt="우는 고양이 사진" src="https://github.com/user-attachments/assets/0ec450a2-f0a5-4941-99e0-7590d74a32f6" />
+<img width="100" height="100" alt="우는 고양이 사진" src="https://github.com/user-attachments/assets/0ec450a2-f0a5-4941-99e0-7590d74a32f6" />
  
 Chat GPT
 
